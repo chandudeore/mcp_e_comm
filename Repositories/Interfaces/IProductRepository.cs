@@ -10,6 +10,4 @@ public interface IProductRepository
     Task<Product> CreateAsync(Product product);
     Task<Product?> FindByIdAsync(uint id);
     Task<PagedResult<Product>> FindAllDynamicAsync(ProductQueryDto query);
-    Task<PagedResult<ProductResponseDto>> GetAllAsync(ProductQueryDto query);
-
 }

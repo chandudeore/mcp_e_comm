@@ -54,9 +54,4 @@ public class ProductService : IProductService
     private static ProductResponseDto Map(Product p) =>
         new(p.Id, p.Title, p.Price, p.Description, p.Category, p.Image, p.Stock, p.RatingRate, p.RatingCount, p.CreatedAt);
 
-    public async Task<PagedResult<ProductResponseDto>> GetAllAsync(ProductQueryDto query)
-    {
-        var items = await _products.GetAllAsync(query); 
-        return items;
-    }
 }
